@@ -1,0 +1,47 @@
+*{margin: 0;
+  padding: 0;
+}
+
+.main{
+ height: 100vh;
+ width: 100vw;
+ background: #226f70;
+ background: linear-gradient(0deg, rgba(34, 111, 112, 1) 100%, rgba(253, 187, 45, 1) 100%);
+ display: flex;
+ justify-content: center;
+ align-items: center;
+
+}
+.conatiner{
+ height: 450px;
+ width: 700px;
+ background: #22C1C3;
+ background: linear-gradient(0deg, rgba(34, 193, 195, 1) 58%, rgba(253, 187, 45, 1) 100%);
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ padding: 10px;
+}
+.rightbox img{
+  height: 450px;
+ border-radius: 30px;
+}
+.leftbox{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  line-height: 30px;
+}
+.likes{
+ display: flex;
+ flex-direction: row-reverse;
+ gap: 10px; 
+
+}
+.comments{
+  display: flex;
+  flex-direction: row;
+  gap: 30px;  
+}
